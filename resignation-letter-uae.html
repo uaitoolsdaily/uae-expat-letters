@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resignation Letter UAE: Free Template and Generator</title>
+<meta name="description" content="Free UAE resignation letter generator. Fill in your details, copy or print a professional resignation letter with your notice period and last working day.">
+<link rel="canonical" href="https://uaitoolsdaily.github.io/uae-expat-letters/resignation-letter-uae.html">
+<link rel="alternate" hreflang="en" href="https://uaitoolsdaily.github.io/uae-expat-letters/resignation-letter-uae.html">
+<link rel="alternate" hreflang="ar" href="https://uaitoolsdaily.github.io/uae-expat-letters/ar-resignation-letter.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I have to give notice before resigning in the UAE?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your contract sets the notice period, normally 30 to 90 days, and notice should be in writing."}},{"@type":"Question","name":"What should a resignation letter include?","acceptedAnswer":{"@type":"Answer","text":"Your name and job title, the company, the date, a clear statement that you resign, your notice period and last working day, and a polite closing."}},{"@type":"Question","name":"Does the letter need to be stamped?","acceptedAnswer":{"@type":"Answer","text":"Usually no, but ask HR to sign or acknowledge a copy so you can prove you gave notice."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a href="./">UAE Letters & Checklists</a><a class="lang" href="ar-resignation-letter.html">العربية</a></div></header>
+<main class="wrap">
+<h1>UAE Resignation Letter Generator</h1>
+<p class="lead">Fill in the boxes and your resignation letter is written for you. Copy it or print it.</p>
+<form id="f" class="card" onsubmit="return false">
+  <label for="date">Letter date</label>
+  <input id="date" type="date">
+  <label for="name">Your full name</label>
+  <input id="name" type="text" placeholder="e.g. Ahmed Khan">
+  <label for="title">Your job title</label>
+  <input id="title" type="text" placeholder="e.g. Sales Executive">
+  <label for="company">Company name</label>
+  <input id="company" type="text" placeholder="e.g. ABC Trading LLC">
+  <label for="mgr">Manager or HR name (optional)</label>
+  <input id="mgr" type="text">
+  <label for="notice">Notice period (days)</label>
+  <input id="notice" type="number" value="30">
+</form>
+<h2>Your letter</h2>
+<textarea id="out" class="letter" dir="ltr"></textarea>
+<div class="actions"><button id="copy" type="button">Copy text</button><button id="print" type="button">Print</button></div>
+<h2>Resignation in the UAE: quick tips</h2><ul><li>Give notice in writing and keep a copy, ideally signed or acknowledged by HR.</li><li>The notice period is set in your contract, normally 30 to 90 days.</li><li>Ask about final dues: gratuity, unused leave, pending salary and any notice pay.</li></ul><p>Calculate what you may be owed: <a href="https://uaitoolsdaily.github.io/uae-gratuity/final-settlement-calculator.html">final settlement calculator</a>.</p>
+<div class="ad"></div>
+<div class="note"><strong>General template.</strong> Edit the letter to fit your situation and your employer's process. This is not legal advice. Check your contract and the official UAE labour rules.</div>
+<h2>Frequently asked questions</h2>
+<details><summary>Do I have to give notice before resigning in the UAE?</summary><p>Yes. Your contract sets the notice period, normally 30 to 90 days, and notice should be in writing.</p></details>
+<details><summary>What should a resignation letter include?</summary><p>Your name and job title, the company, the date, a clear statement that you resign, your notice period and last working day, and a polite closing.</p></details>
+<details><summary>Does the letter need to be stamped?</summary><p>Usually no, but ask HR to sign or acknowledge a copy so you can prove you gave notice.</p></details>
+<h2 class="more">More</h2>
+<ul class="more"><li><a href="./">All letters and checklists</a></li><li><a href="resignation-letter-uae.html">Resignation letter</a></li><li><a href="salary-certificate-request-letter.html">Salary certificate request</a></li><li><a href="noc-letter-request.html">NOC letter request</a></li><li><a href="leave-request-letter-uae.html">Leave request letter</a></li><li><a href="experience-certificate-request-letter.html">Experience certificate request</a></li><li><a href="moving-to-uae-checklist.html">Moving to the UAE checklist</a></li><li><a href="job-offer-checklist-uae.html">Job offer checklist</a></li><li><a href="https://uaitoolsdaily.github.io/uae-gratuity/">End of service gratuity calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-vat-calculator/">VAT, property fees and corporate tax calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-car-loan-calculator/">Car loan EMI calculator</a></li></ul>
+</main>
+<footer><div class="wrap">© UAE Letters & Checklists · <a href="privacy.html">Privacy</a></div></footer>
+<script>
+(function(){
+var ar=false;
+function $(id){return document.getElementById(id);}
+function v(id,fb){var e=$(id);return e&&e.value.trim()?e.value.trim():fb;}
+var LOC=ar?"ar-AE-u-nu-latn":"en-GB";
+function fmt(d){return d.toLocaleDateString(LOC,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});}
+function dt(id,fb){var e=$(id);if(!e||!e.value)return fb;return fmt(new Date(e.value+"T00:00:00Z"));}
+function addDays(id,n){var e=$(id);if(!e||!e.value||isNaN(n))return null;var d=new Date(e.value+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return fmt(d);}
+function diffDays(a,b){var x=$(a),y=$(b);if(!x.value||!y.value)return null;return Math.round((new Date(y.value)-new Date(x.value))/86400000)+1;}
+if($("date")&&!$("date").value){$("date").value=new Date().toISOString().slice(0,10);}
+function build(){var n=parseInt($("notice").value,10),last=addDays("date",n);var to=v("mgr","Sir/Madam");return dt("date","[Date]")+"\n\n"+to+"\n"+v("company","[Company name]")+"\n\nSubject: Resignation - "+v("name","[Your name]")+", "+v("title","[Job title]")+"\n\nDear "+to+",\n\nI am writing to formally resign from my position as "+v("title","[Job title]")+" at "+v("company","[Company name]")+". In line with my employment contract and UAE labour law, I will serve my notice period of "+(isNaN(n)?"[number]":n)+" days"+(last?", and my last working day will be "+last:"")+".\n\nDuring this time I will do my best to hand over my work smoothly. Please let me know the process for my final settlement, including end of service gratuity, any unused annual leave, pending salary and the cancellation of my residence visa.\n\nThank you for the opportunity to work with the team and for your support.\n\nSincerely,\n"+v("name","[Your name]");}
+function render(){$("out").value=build();}
+document.querySelectorAll("#f input,#f select").forEach(function(e){e.addEventListener("input",render);e.addEventListener("change",render);});
+$("copy").addEventListener("click",function(){var t=$("out"),b=$("copy"),o=b.textContent;function done(){b.textContent="Copied";setTimeout(function(){b.textContent=o;},1500);}
+t.select();if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,function(){document.execCommand("copy");done();});}else{document.execCommand("copy");done();}});
+$("print").addEventListener("click",function(){window.print();});
+render();
+})();
+</script>
+</body>
+</html>
