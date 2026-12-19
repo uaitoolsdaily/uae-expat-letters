@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leave Request Letter UAE: Annual and Sick Leave Template</title>
+<meta name="description" content="Free leave application letter for UAE employees. Choose annual, sick, emergency or unpaid leave, fill in dates, copy or print.">
+<link rel="canonical" href="https://uaitoolsdaily.github.io/uae-expat-letters/leave-request-letter-uae.html">
+<link rel="alternate" hreflang="en" href="https://uaitoolsdaily.github.io/uae-expat-letters/leave-request-letter-uae.html">
+<link rel="alternate" hreflang="ar" href="https://uaitoolsdaily.github.io/uae-expat-letters/ar-leave-request-letter.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I ask for annual leave in the UAE?","acceptedAnswer":{"@type":"Answer","text":"Send a short written request to your manager or HR with the dates, and wait for approval before booking travel."}},{"@type":"Question","name":"Do I need a medical certificate for sick leave?","acceptedAnswer":{"@type":"Answer","text":"Usually yes, from a licensed doctor or clinic."}},{"@type":"Question","name":"How much notice should I give?","acceptedAnswer":{"@type":"Answer","text":"Follow your company policy. Two weeks or more for planned leave is common."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a href="./">UAE Letters & Checklists</a><a class="lang" href="ar-leave-request-letter.html">العربية</a></div></header>
+<main class="wrap">
+<h1>UAE Leave Request Letter Generator</h1>
+<p class="lead">Write a clear leave application in seconds. Pick the leave type and dates.</p>
+<form id="f" class="card" onsubmit="return false">
+  <label for="date">Letter date</label>
+  <input id="date" type="date">
+  <label for="name">Your full name</label>
+  <input id="name" type="text" placeholder="e.g. Ahmed Khan">
+  <label for="title">Your job title</label>
+  <input id="title" type="text" placeholder="e.g. Sales Executive">
+  <label for="company">Company name</label>
+  <input id="company" type="text" placeholder="e.g. ABC Trading LLC">
+  <label for="type">Type of leave</label>
+  <select id="type"><option value="annual leave">Annual leave</option><option value="sick leave">Sick leave</option><option value="emergency leave">Emergency leave</option><option value="unpaid leave">Unpaid leave</option></select>
+  <label for="from">Leave starts</label>
+  <input id="from" type="date">
+  <label for="to">Leave ends</label>
+  <input id="to" type="date">
+  <label for="cover">Colleague covering your work (optional)</label>
+  <input id="cover" type="text">
+</form>
+<h2>Your letter</h2>
+<textarea id="out" class="letter" dir="ltr"></textarea>
+<div class="actions"><button id="copy" type="button">Copy text</button><button id="print" type="button">Print</button></div>
+<h2>UAE leave basics</h2><ul><li>Annual leave is normally 30 calendar days per year after one year of service, with 2 days a month between 6 months and a year.</li><li>Sick leave normally needs a medical certificate.</li><li>Check your contract and company policy for approval rules.</li></ul><p>Calculate unused leave pay: <a href="https://uaitoolsdaily.github.io/uae-gratuity/annual-leave-calculator.html">annual leave calculator</a>.</p>
+<div class="ad"></div>
+<div class="note"><strong>General template.</strong> Edit the letter to fit your situation and your employer's process. This is not legal advice. Check your contract and the official UAE labour rules.</div>
+<h2>Frequently asked questions</h2>
+<details><summary>How do I ask for annual leave in the UAE?</summary><p>Send a short written request to your manager or HR with the dates, and wait for approval before booking travel.</p></details>
+<details><summary>Do I need a medical certificate for sick leave?</summary><p>Usually yes, from a licensed doctor or clinic.</p></details>
+<details><summary>How much notice should I give?</summary><p>Follow your company policy. Two weeks or more for planned leave is common.</p></details>
+<h2 class="more">More</h2>
+<ul class="more"><li><a href="./">All letters and checklists</a></li><li><a href="resignation-letter-uae.html">Resignation letter</a></li><li><a href="salary-certificate-request-letter.html">Salary certificate request</a></li><li><a href="noc-letter-request.html">NOC letter request</a></li><li><a href="leave-request-letter-uae.html">Leave request letter</a></li><li><a href="experience-certificate-request-letter.html">Experience certificate request</a></li><li><a href="moving-to-uae-checklist.html">Moving to the UAE checklist</a></li><li><a href="job-offer-checklist-uae.html">Job offer checklist</a></li><li><a href="https://uaitoolsdaily.github.io/uae-gratuity/">End of service gratuity calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-vat-calculator/">VAT, property fees and corporate tax calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-car-loan-calculator/">Car loan EMI calculator</a></li></ul>
+</main>
+<footer><div class="wrap">© UAE Letters & Checklists · <a href="privacy.html">Privacy</a></div></footer>
+<script>
+(function(){
+var ar=false;
+function $(id){return document.getElementById(id);}
+function v(id,fb){var e=$(id);return e&&e.value.trim()?e.value.trim():fb;}
+var LOC=ar?"ar-AE-u-nu-latn":"en-GB";
+function fmt(d){return d.toLocaleDateString(LOC,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});}
+function dt(id,fb){var e=$(id);if(!e||!e.value)return fb;return fmt(new Date(e.value+"T00:00:00Z"));}
+function addDays(id,n){var e=$(id);if(!e||!e.value||isNaN(n))return null;var d=new Date(e.value+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return fmt(d);}
+function diffDays(a,b){var x=$(a),y=$(b);if(!x.value||!y.value)return null;return Math.round((new Date(y.value)-new Date(x.value))/86400000)+1;}
+if($("date")&&!$("date").value){$("date").value=new Date().toISOString().slice(0,10);}
+function build(){var d=diffDays("from","to");var sel=$("type");return dt("date","[Date]")+"\n\nTo: Line Manager / HR Department\n"+v("company","[Company name]")+"\n\nSubject: Application for "+sel.value+"\n\nDear Sir/Madam,\n\nI, "+v("name","[Your name]")+", "+v("title","[Job title]")+", would like to request "+sel.value+" from "+dt("from","[start date]")+" to "+dt("to","[end date]")+(d&&d>0?" ("+d+" calendar days)":"")+"."+(v("cover","")?"\n\n"+v("cover","")+" has agreed to cover my urgent tasks while I am away.":"")+"\n\nI will make sure my work is up to date before I leave. I would be grateful for your approval.\n\nThank you,\n"+v("name","[Your name]");}
+function render(){$("out").value=build();}
+document.querySelectorAll("#f input,#f select").forEach(function(e){e.addEventListener("input",render);e.addEventListener("change",render);});
+$("copy").addEventListener("click",function(){var t=$("out"),b=$("copy"),o=b.textContent;function done(){b.textContent="Copied";setTimeout(function(){b.textContent=o;},1500);}
+t.select();if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(done,function(){document.execCommand("copy");done();});}else{document.execCommand("copy");done();}});
+$("print").addEventListener("click",function(){window.print();});
+render();
+})();
+</script>
+</body>
+</html>
